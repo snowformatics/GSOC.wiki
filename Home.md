@@ -4,5 +4,5 @@ Welcome to the BluVision Google Summer of Code project!
 1. [Instructions for students](https://github.com/snowformatics/GSOC/wiki/Instructions-for-students)
 1. Project ideas
    * [[Easy] Classification of Blumeria graminis hyphal colonies with sporulation](https://github.com/snowformatics/GSOC/wiki/Classification-of-Blumeria-graminis-hyphal-colonies-with-sporulation)<br>
-   * 
+   * [[Medium]Development of a graphical interface for the BluVision Macro Modul](test)
 1. [Mentors](https://github.com/snowformatics/GSOC/wiki/Mentors)
