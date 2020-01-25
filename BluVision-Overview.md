@@ -1,13 +1,22 @@
 # About BluVsion
 
-Some intro and the picture from the poster
+Some light intro and the picture from the poster about the entire sofwtare
 
 # About our organization
 The IPK is one of the world's leading international institutions in the field of plant genetics and crop science. Its research program and services contribute materially to conserving, exploring and exploiting crop diversity. Its research goals are driven by the need to ensure an efficient and sustainable supply of food, energy and raw materials, thereby addressing a major global ecological challenge.
 
 # What software we create?
-BluVision is a software and hardware framework for high-throughput image acquisition and analysis of microscopic and macroscopic images in plant pathology. The microscopic module is based on a state of the art high-throughput microscope scanner (Zeiss Axio Scan.Z1). <s>The scanner generates multidimensional images such as Z-stacks, multilocation experiments, virtual slides, and pack them in a proprietary but widely supported CZI file format. </s> **The Macroscopic Module...**
-Our image analysis pipeline is aimed to detect and analyze microscopic infection events (see figure XY) **and macro.... ** Whereas some modules of the framework run already as advanced prototypes, some other parts still need developers input.
+BluVision is a software and hardware framework for high-throughput image acquisition and analysis of microscopic and macroscopic images in plant pathology. The microscopic module is based on a state of the art high-throughput microscope scanner (Zeiss Axio Scan.Z1). <s>The scanner generates multidimensional images such as Z-stacks, multilocation experiments, virtual slides, and pack them in a proprietary but widely supported CZI file format. </s> 
+
+**The Macroscopic Module...**
+
+
+Our image analysis pipeline is aimed to detect and analyze microscopic infection events (see figure XY) 
+
+**and macro....** 
+
+
+ Whereas some modules of the framework run already as advanced prototypes, some other parts still need developers input.
 
 
  
