@@ -1,4 +1,4 @@
-### Stefanie Lück
+### Stefanie Lück (Maintainer of BluVision)
 Research group Bioinformatics and Information Technology
 Department of Breeding Research
 Leibniz Institute of Plant Genetics and Crop Plant Research (IPK)
