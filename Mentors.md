@@ -1,0 +1,28 @@
+### Stefanie Lück
+Research group Bioinformatics and Information Technology
+Department of Breeding Research
+Leibniz Institute of Plant Genetics and Crop Plant Research (IPK)
+OT Gatersleben
+Corrensstrasse 3
+06466 Stadt Seeland
+Germany
+
+Tel.	+49 039482 – 5378 <br>
+Fax	+49 039482 – 5692 <br>
+Email	lueck@ipk-gatersleben.de
+
+
+
+### Dr. Dimitar Douchkov
+Research group Biotrophy and Immunity
+Department of Breeding Research
+Leibniz Institute of Plant Genetics and Crop Plant Research (IPK)
+OT Gatersleben
+Corrensstrasse 3
+06466 Stadt Seeland
+Germany
+
+Tel.	+49 039482 – 5285 <br>
+Fax	+49 039482 – 5692 <br>
+Email	douchkov@ipk-gatersleben.de
+
