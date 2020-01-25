@@ -18,5 +18,5 @@ Easy
 We will use a [Slack channel](https://slack.com/share/ISTPL3DTK/NVleBJj5viJTJvRVnWleXXLw/enQtOTExODAyMTE1OTM3LTExMzNmZmY5OTNkZDlkY2Q3N2MxYmQxMDlhOTkyYzA3ZGU4M2VlZTFmMzEwMWQyMDY0NmZhYzEzZWI0OWE3ODg) for discussions and Email correspondence.
 
 ### Potential mentors: 
-Stefanie Lück
+Stefanie Lück <br>
 Dimitar Douchkov
