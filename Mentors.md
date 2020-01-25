@@ -13,7 +13,7 @@ Email	lueck@ipk-gatersleben.de
 
 
 
-### Dr. Dimitar Douchkov
+### Dr. Dimitar Douchkov (Administrator)
 Research group Biotrophy and Immunity
 Department of Breeding Research
 Leibniz Institute of Plant Genetics and Crop Plant Research (IPK)
