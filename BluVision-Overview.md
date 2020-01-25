@@ -1,0 +1,24 @@
+# About BluVsion
+
+Some intro and the picture from the poster
+
+# About our organization
+The IPK is one of the world's leading international institutions in the field of plant genetics and crop science. Its research program and services contribute materially to conserving, exploring and exploiting crop diversity. Its research goals are driven by the need to ensure an efficient and sustainable supply of food, energy and raw materials, thereby addressing a major global ecological challenge.
+
+# What software we create?
+BluVision is a software and hardware framework for high-throughput image acquisition and analysis of microscopic and macroscopic images in plant pathology. The microscopic module is based on a state of the art high-throughput microscope scanner (Zeiss Axio Scan.Z1). The scanner generates multidimensional images such as Z-stacks, multilocation experiments, virtual slides, and pack them in a proprietary but widely supported CZI file format. Our image analysis pipeline is aimed to detect and analyze microscopic infection events (see figure XY). Whereas some modules of the framework run already as advanced prototypes, some other parts still need developers input.
+ 
+# Why is it interesting?
+Novel tools and technologies enabled wide use of high-throughput microscopy image analysis in several fields of medicine and life sciences but the available software applications are still very limited. Software developers with expertise in this area are expected to be highly demanded in the future.
+ 
+# Who uses it?
+As any project still in development, the use of the software is limited but we have used it successfully in several scientific projects in the area of plant pathology. By adding more features, and most importantly a GUI, we will increase the functionality of the software and will make it accessible to a broader group of potential users in plant pathology and beyond.  
+
+
+# What languages is it written in?
+Python...
+ 
+# How is it going to change the world?
+Crop protection is mostly provided by the application of chemical agents, which can be harmful to the environment while a more sustainable disease control is resistance breeding. The plant breeding is as old as the domestication of the first agricultural plants (>10 000 years). The “Green revolution” of the 1950-1960 or the more recent genomics revolution introduced many new approaches and technologies but the observation methods of the breeders remained mostly unchanged. Typically, a breeder will look on the appearance (phenotype) of the plant and will select for plants that carry favorable traits, such as higher grain yield or stronger resistance to diseases. Introducing of the so-called molecular markers was the first significant improvement to boost dramatically breeding research. Recently, new observation methods for so-called phenotyping were introduced, thus providing the fundament for another breeding revolution. However, phenotyping of the microscopic early, and most critical stages of the interactions between plants and pathogens, was significantly embarrassed by a lack of technology for high-throughput automated microscopy. To meet this challenge, we have developed the “BluVision” Framework aimed to allow strictly quantitative assessment of disease and host responses on macroscopic and microscopic level.
+The platform is using different types of image acquisition hardware (micro- and macro imaging) and image analysis techniques (pixel- and object-based). However, the complexity of certain image analysis tasks requires more sophisticated approaches as Deep learning/CNNs.
+
