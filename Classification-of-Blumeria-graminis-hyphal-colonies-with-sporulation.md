@@ -1,8 +1,7 @@
 ## Classification of Blumeria graminis hyphae colonies with sporulation
 
-Students will receive a image dataset and after a introduction how to annotate this dataset in two classes, hyphae without sporulation and hyphae with sporulation (up to 5000 images per class). After the labeling (project phase I), students will use the images to develop a convolutional neural network with a Python Deep Learning library. We will provide starter code to create a convolutional neural network (CNN). Students should do Hyperparameter Tuning and experiments autonomous (project phase II). After a CNN model could be established, the student will receive  a small test set to validate the accuracy of the model with human annotation (project phase III).
-
 ### Project description: 
+The student will receive an image data set and after an introduction he/she will annotate this data set in **two** classes, hyphae without sporulation and hyphae with sporulation (up to 5000 images per class). After the labeling (project phase I), students will use the images to develop a convolutional neural network with a Python Deep Learning library. We will provide starter code to create a convolutional neural network (CNN). Students should tune hyperparameters and carry out experiments to establish a model of high accuracy (project phase II). After a CNN model could be established, the student will receive a small test set to validate the accuracy of the model in comparison to human annotation (project phase III).
 
 ### Skills: 
 
