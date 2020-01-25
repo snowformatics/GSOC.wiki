@@ -1,20 +1,23 @@
-# Classification of Blumeria graminis hyphal colonies with sporulation
+## Classification of Blumeria graminis hyphae colonies with sporulation
 
-## Project description: 
+Students will receive a image dataset and after a introduction how to annotate this dataset in two classes, hyphae without sporulation and hyphae with sporulation (up to 5000 images per class). After the labeling (project phase I), students will use the images to develop a convolutional neural network with a Python Deep Learning library. We will provide starter code to create a convolutional neural network (CNN). Students should do Hyperparameter Tuning and experiments autonomous (project phase II). After a CNN model could be established, the student will receive  a small test set to validate the accuracy of the model with human annotation (project phase III).
 
-## Skills: 
+### Project description: 
 
-Must have: Medium Python knowledge
-Nice to have: Comupter vision, Deep öearning libraries (Keras, tensorflow...)
-Note: GPU hardware or knowledge is not required, CPU is fine
+### Skills: 
 
-We will provide starter code to create a convolutional neural network (CNN). Students should do Hyperparameter Tuning and experiments autonomus. 
+* Must have: Medium Python knowledge <br>
+* Nice to have: Comupter vision (openCV), Deep learning libraries (Keras, tensorflow, Pytorch...)
+* Note: GPU hardware or knowledge is not required, CPU is fine
+ 
 
-## Difficulty level: 
-Easy to intermediate 
+### Difficulty level: 
+Easy
 
 
-## Related Readings/Links: 
-was there a mailing list discussion about this topic? standards you want the students to read first? bugs/feature requests?
+### Related Readings/Links: 
+We will use a [Slack channel](https://slack.com/share/ISTPL3DTK/NVleBJj5viJTJvRVnWleXXLw/enQtOTExODAyMTE1OTM3LTExMzNmZmY5OTNkZDlkY2Q3N2MxYmQxMDlhOTkyYzA3ZGU4M2VlZTFmMzEwMWQyMDY0NmZhYzEzZWI0OWE3ODg) for discussions and Email correspondence.
 
-## Potential mentors: A list of mentors likely to be involved with this project, so students know who to look for on IRC/mailing lists if they have questions. (If you've had trouble with students overwhelming specific mentors, feel free to re-iterate here if students should contact the mailing list to reach all mentors.)
+### Potential mentors: 
+Stefanie Lück
+Dimitar Douchkov
