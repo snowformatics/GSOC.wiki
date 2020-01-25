@@ -6,9 +6,10 @@ Some intro and the picture from the poster
 The IPK is one of the world's leading international institutions in the field of plant genetics and crop science. Its research program and services contribute materially to conserving, exploring and exploiting crop diversity. Its research goals are driven by the need to ensure an efficient and sustainable supply of food, energy and raw materials, thereby addressing a major global ecological challenge.
 
 # What software we create?
-BluVision is a software and hardware framework for high-throughput image acquisition and analysis of microscopic and macroscopic images in plant pathology. The microscopic module is based on a state of the art high-throughput microscope scanner (Zeiss Axio Scan.Z1). The scanner generates multidimensional images such as Z-stacks, multilocation experiments, virtual slides, and pack them in a proprietary but widely supported CZI file format. Our image analysis pipeline is aimed to detect and analyze microscopic infection events (see figure XY). Whereas some modules of the framework run already as advanced prototypes, some other parts still need developers input.
+BluVision is a software and hardware framework for high-throughput image acquisition and analysis of microscopic and macroscopic images in plant pathology. The microscopic module is based on a state of the art high-throughput microscope scanner (Zeiss Axio Scan.Z1). <s>The scanner generates multidimensional images such as Z-stacks, multilocation experiments, virtual slides, and pack them in a proprietary but widely supported CZI file format. </s> **The Macroscopic Module...**
+Our image analysis pipeline is aimed to detect and analyze microscopic infection events (see figure XY) **and macro.... ** Whereas some modules of the framework run already as advanced prototypes, some other parts still need developers input.
 
-Macrobot
+
  
 # Why is it interesting?
 Novel tools and technologies enabled wide use of high-throughput microscopy image analysis in several fields of medicine and life sciences but the available software applications are still very limited. Software developers with expertise in this area are expected to be highly demanded in the future.
