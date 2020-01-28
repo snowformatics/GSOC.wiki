@@ -7,7 +7,7 @@ The BluVision Macrobot modul has reached the alpha status and we would like to p
 
 * Must have: Medium Python knowledge <br>
 * Nice to have: GUI development, web frameworks, software development 
-* Note: We prefer a web based solution (check out )
+* Note: We prefer a web based solution
  
 
 ### Difficulty level: 
