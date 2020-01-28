@@ -9,7 +9,7 @@ Germany
 
 Tel.	+49 039482 – 5378 <br>
 Fax	+49 039482 – 5692 <br>
-Email	lueck@ipk-gatersleben.de
+Email	lueckATipk-gatersleben.de
 
 
 
@@ -24,5 +24,5 @@ Germany
 
 Tel.	+49 039482 – 5285 <br>
 Fax	+49 039482 – 5692 <br>
-Email	douchkov@ipk-gatersleben.de
+Email	douchkovATipk-gatersleben.de
 
