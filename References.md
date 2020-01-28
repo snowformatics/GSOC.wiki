@@ -7,12 +7,12 @@
 
 ## Publications 
 
-2020 <br>
+### 2020 <br><br>
 Lück S., M. Strickert, M. Lorbeer, F. Melchert, A. Backhaus, D. Kilias, U. Seiffert, P. Schweizer, A. Djamei, and D. Douchkov.
 “Macrobot” – an automated segmentation-based system for powdery mildew disease quantification. Plant Phenomics (submitted)
  <br>
-2019
- <br>
+### 2019
+ <br><br>
 Lueck et al., (2019). “Blaster” – a graphical user interface for common sequence analysis tools. Journal of Open Source Software, 4(44), 1411, https://doi.org/10.21105/joss.01411
  <br>
 Lück S, Kreszies T, Strickert M, Schweizer P, Kuhlmann M, Douchkov D
@@ -21,7 +21,7 @@ siRNA-Finder (si-Fi) software for RNAi-target design and off-target prediction. 
 Rajaraman J, Douchkov D, Lück S, Hensel G, Nowara D, Pogoda M, Rutten T, Meitzel T, Brassac J, Höfle C, Hückelhoven R, Klinkenberg J, Trujillo M, Bauer E, Schmutzer T, Himmelbach A, Mascher M, Lazzari B, Stein N, Kumlehn J, Schweizer P
 Evolutionarily conserved partial gene duplication in the Triticeae tribe of grasses confers pathogen resistance. Genome Biol. 19 (2018) 116. dx.doi.org/10.1186/s13059-018-1472-7
  <br>
-2017 <br>
+### 2017 <br><br>
 Chowdhury J, Lück S, Rajaraman J, Douchkov D, Shirley N J, Schwerdt J G, Schweizer P, Fincher G B, Burton R A, Little A     	
 Altered expression of genes implicated in xylan biosynthesis affects penetration resistance against powdery mildew. Front. Plant Sci. 8 (2017) 445. dx.doi.org/10.3389/fpls.2017.00445 <br>
 2016 <br>
