@@ -20,7 +20,7 @@ Our image analysis pipeline is aimed to detect and analyze microscopic infection
 
  Whereas some modules of the framework run already as advanced prototypes, some other parts still need developers input.
 
-
+![BluVision Modules](https://github.com/snowformatics/GSOC/blob/master/Bild7.png?raw=true)
  
 # Why is it interesting?
 Novel tools and technologies enabled wide use of high-throughput microscopy image analysis in several fields of medicine and life sciences but the available software applications are still very limited. Software developers with expertise in this area are expected to be highly demanded in the future.
