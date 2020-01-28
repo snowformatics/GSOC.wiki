@@ -13,6 +13,7 @@ We will use Git.
 We will use Github Issue tracker to track and solve bugs in project phase II and III.
 
 1. Where should students look to find the Repository?
+
 Repository for project I (Hyphae):
 https://github.com/snowformatics/GSOC/tree/master/GUI
 
