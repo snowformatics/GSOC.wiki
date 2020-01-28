@@ -30,6 +30,7 @@ Down-regulation of the glucan synthase-like 6 gene (HvGsl6) in barley leads to d
  
 Douchkov D, Lueck S, Hensel G, Kumlehn J, Rajaraman J, Johrde A, Doblin M S, Beahan C T, Kopischke M, Fuchs R, Lipka V, Niks R E, Bulone V, Chowdhury J, Little A, Burton R A, Bacic A, Fincher G B, Schweizer P
 The barley (Hordeum vulgare) cellulose synthase-like D2 gene (HvCslD2) mediates penetration resistance to host-adapted and nonhost isolates of the powdery mildew fungus. New Phytol. 212 (2016) 421-433. dx.doi.org/10.1111/nph.14065 <br>
+
 Rajaraman J, Douchkov D, Hensel G, Stefanato F, Gordon A, Ereful N, Caldararu O, Petrescu A-J, Kumlehn J, Boyd L, Schweizer P
 An LRR/malectin receptor-like kinase mediates resistance to non-adapted and adapted powdery mildew fungi in barley and wheat. Front. Plant Sci. 7 (2016) 1836. dx.doi.org/10.3389/fpls.2016.01836
  <br>
