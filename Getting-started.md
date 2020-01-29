@@ -17,9 +17,15 @@ Images will be uploaded to our [electronic Data Archive Library](https://edal.ip
 
 1. What's the process for submitting your first bug fix? 
 
-    We will use Github Issue tracker to track and solve bugs in project phase II and III.
+    We suggest to help us with documentation of [BluVision](https://github.com/snowformatics/BluVision). Help us writing 
+    docstrings (numpy style) to generate a Sphinx documentation.
+
+    More advanced users can help us to write an integration test for the BluVision Macro module.
 
 1. Where should students look to find the Repository?
+
+    BluVision:
+    https://github.com/snowformatics/BluVision
 
     Repository for project I (Hyphae):
     https://github.com/snowformatics/GSOC/tree/master/GUI
