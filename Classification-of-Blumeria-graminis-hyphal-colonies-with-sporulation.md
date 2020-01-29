@@ -6,7 +6,7 @@ Hyphae segmentation and classification of the BluVision Micro Module has reached
 <img src="https://github.com/snowformatics/GSOC/blob/master/Slide2.PNG"><br>
 Figure 1: Blumeria graminis hyphae detetcion 
 
-<img src="https://github.com/snowformatics/GSOC/blob/master/Slide3.PNG"><br>
+<img src="https://github.com/snowformatics/GSOC/blob/master/Slide3.PNG width="120%" height="120%""><br>
 Figure 1: Blumeria graminis sporulation
 
 Our student will receive an image data set and after an introduction he/she will annotate this data set into **two** classes, hyphae without sporulation and hyphae with sporulation (up to 5000 images per class). After the image labeling (project phase I), students will use the images to develop a convolutional neural network with a Python Deep Learning library. We will provide starter code to create a convolutional neural network (CNN). Students should tune hyperparameters and carry out experiments to establish a model of high accuracy (project phase II). After a CNN model could be established, the student will receive a small test set to validate the accuracy of the model in comparison to human annotation (project phase III).
