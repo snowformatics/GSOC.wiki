@@ -1,11 +1,12 @@
 # About BluVision
 
-Deep investigation of the intimate details of the plant-pathogen interactions is essential to truly understand the defense mechanism of the plants and the evading strategies of the pathogens. By using this knowledge in plant breeding we may significantly diminish the enormous disease-related losses in agriculture by simultaneous reduction of application of potentially hazardous pesticides. We have developed the BluVision image analysis Framework for studying plant-pathogen interactions on micro- and macroscopic level. The system is build to cover the complete life cycle of the important barley and wheat pathogen powdery mildew (Blumeria graminis) by collecting and analyzing image data from three key developmental stages but can be applied also to other plant-pathogen interactions.
+Deep investigation of the intimate details of the plant-pathogen interactions is essential to truly understand the defense mechanism of the plants and the evading strategies of the pathogens. By using this knowledge in plant breeding we may significantly diminish the enormous disease-related losses in agriculture by simultaneous reduction of application of potentially hazardous pesticides. We have developed the BluVision image analysis Framework for studying plant-pathogen interactions on micro- and macroscopic level. The system is build to cover the complete life cycle (Figure 2) of the important barley and wheat pathogen powdery mildew (Blumeria graminis, Figure 1) by collecting and analyzing image data from three key developmental stages but can be applied also to other plant-pathogen interactions.
 
-<img src="https://github.com/snowformatics/GSOC/blob/master/Slide1.png" width="50%" height="50%"><br>
-Blumeria graminis
+<img src="https://github.com/snowformatics/GSOC/blob/master/Slide1.png" width="70%" height="70%"><br>
+### Fig. 1: Blumeria graminis
 
-
+<img src="https://github.com/snowformatics/GSOC/blob/master/Bild3.png" width="70%" height="70%"><br>
+### Fig. 2: Blumeria graminis life cycle
 
 # About our organization
 The IPK is one of the world's leading international institutions in the field of plant genetics and crop science. Its research program and services contribute materially to conserving, exploring and exploiting crop diversity. Its research goals are driven by the need to ensure an efficient and sustainable supply of food, energy and raw materials, thereby addressing a major global ecological challenge.
