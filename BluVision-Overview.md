@@ -12,10 +12,14 @@ Deep investigation of the intimate details of the plant-pathogen interactions is
 The IPK is one of the world's leading international institutions in the field of plant genetics and crop science. Its research program and services contribute materially to conserving, exploring and exploiting crop diversity. Its research goals are driven by the need to ensure an efficient and sustainable supply of food, energy and raw materials, thereby addressing a major global ecological challenge.
 
 # What software we create?
-BluVision is a software and hardware framework for high-throughput image acquisition and analysis of microscopic and macroscopic images in plant pathology. The microscopic module is based on a state of the art high-throughput microscope scanner (Zeiss Axio Scan.Z1). <s>The scanner generates multidimensional images such as Z-stacks, multilocation experiments, virtual slides, and pack them in a proprietary but widely supported CZI file format. </s> 
+BluVision is a software and hardware framework for high-throughput image acquisition and analysis of microscopic and macroscopic images in plant pathology (Figure 3). The microscopic module is based on a state of the art high-throughput microscope scanner (Zeiss Axio Scan.Z1) (Figure 4). The macroscopic module is based on a custom fully automated multispectral 2D imaging station (Figure 5).
 
-**The Macroscopic Module...**
-
+<img src="https://github.com/snowformatics/GSOC/blob/master/Slide4.PNG" width="70%" height="70%"><br>
+### Figure 3: BluVision Framework
+<img src="https://github.com/snowformatics/GSOC/blob/master/Bild4.png" width="70%" height="70%"><br>
+### Figure 4: BluVision Micro Module
+<img src="https://github.com/snowformatics/GSOC/blob/master/Bild2.png" width="70%" height="70%"><br>
+### Figure 5: BluVision Macro Module
 
 Our image analysis pipeline is aimed to detect and analyze microscopic infection events (see figure XY) 
 
