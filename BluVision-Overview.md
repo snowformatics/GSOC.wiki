@@ -15,19 +15,22 @@ The IPK is one of the world's leading international institutions in the field of
 BluVision is a software and hardware framework for high-throughput image acquisition and analysis of microscopic and macroscopic images in plant pathology (Figure 3). The microscopic module is based on a state of the art high-throughput microscope scanner (Zeiss Axio Scan.Z1) (Figure 4). The macroscopic module is based on a custom fully automated multispectral 2D imaging station (Figure 5).
 
 <img src="https://github.com/snowformatics/GSOC/blob/master/Slide4.PNG" width="90%" height="90%"><br>
-### Figure 3: BluVision Framework<br>
+### Figure 3: BluVision Framework
 
 <img src="https://github.com/snowformatics/GSOC/blob/master/Bild9.png" width="70%" height="70%"><br>
-### Figure 4: BluVision Micro Module<br>
+### Figure 4: BluVision Micro Module
 
 <img src="https://github.com/snowformatics/GSOC/blob/master/Bild8.png" width="70%" height="70%"><br>
-### Figure 5: BluVision Macro Module<br>
+### Figure 5: BluVision Macro Module
 
 
-Our image analysis pipeline is aimed to detect and analyze microscopic infection events (see figure XY) 
+Our image analysis pipeline is aimed to detect and analyze microscopic infection events (Figure 6) and macroscopic disease symptoms (Figure 7). 
 
-**and macro....** 
+<img src="https://github.com/snowformatics/GSOC/blob/master/Bild11.png" width="70%" height="70%"><br>
+### Figure 6: Blumeria graminis hyphae segmentation and prediction
 
+<img src="https://github.com/snowformatics/GSOC/blob/master/Bild10.png" width="70%" height="70%"><br>
+### Figure 7: Blumeria graminis prediction on barley leafs
 
  Whereas some modules of the framework run already as advanced prototypes, some other parts still need developers input.
 
