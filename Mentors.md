@@ -26,3 +26,4 @@ Tel.	+49 039482 – 5285 <br>
 Fax	+49 039482 – 5692 <br>
 Email	douchkovATipk-gatersleben.de
 
+We are based in Germany (UTC+1 / UTC+2).
